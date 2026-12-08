@@ -1,0 +1,36 @@
+SIEU NHI KHAM PHA - HUONG DAN CAI DAT PWA
+========================================
+
+BO FILE NAY GOM:
+- index.html            : app chinh (day du noi dung ban v2 + cac tinh nang moi)
+- manifest.json         : khai bao cai dat PWA
+- sw.js                 : service worker - choi duoc ca khi khong co mang (offline)
+- icon-192.png / icon-512.png / icon-maskable-512.png : bieu tuong app
+- huong-dan-cai-dat.txt : file nay
+
+CACH DUNG:
+1) Giai nen ca thu muc nay len mot noi co HTTPS, vi du:
+   - Netlify Drop (keo tha ca thu muc vao app.netlify.com/drop)
+   - GitHub Pages
+   - May chu rieng co HTTPS
+   (Mo truc tiep file index.html tren dien thoai van choi duoc, nhung nut
+   "Cai ung dung" cua trinh duyet chi xuat hien khi trang chay qua HTTPS
+   hoac localhost.)
+
+2) CAI TREN ANDROID (Chrome):
+   - Mo trang -> nut "Cai app ngay" o trang chu, hoac menu (3 cham) ->
+     "Cai dat ung dung" / "Them vao man hinh chinh".
+   - Bieu tuong Gau se xuat hien o man hinh chinh, mo len la app toan man hinh.
+
+3) CAI TREN iPHONE/iPAD (Safari):
+   - Mo trang bang Safari -> nut Chia se -> "Them vao Man hinh chinh".
+
+4) DU LIEU:
+   - Tien do (sao, tu do Gau, so on cau sai, cai dat am thanh) luu ngay tren may
+     trong localStorage, khoa luu tru: sieuNhiKhamPha_v2 (giu nguyen tu ban cu,
+     nang cap khong mat sao).
+   - Trong Goc bo me co nut tai file sao luu (.json) va khoi phuc khi doi may.
+
+5) CAP NHAT BAN MOI:
+   - Chi can ghi de cac file trong thu muc nay len noi dang chua ban cu,
+     doi so CACHE trong sw.js (v3 -> v4) de may tai ban moi ngay.
