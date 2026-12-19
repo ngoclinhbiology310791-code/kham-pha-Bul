@@ -1,6 +1,6 @@
-/* Sieu Nhi Kham Pha - PWA service worker */
-var CACHE = 'sieu-nhi-kham-pha-v3';
-var CORE = ['./','./index.html','./manifest.json','./icon-192.png','./icon-512.png','./icon-maskable-512.png'];
+/* Sieu Nhi Kham Pha - PWA service worker - cache v11 (16 chu de, 112 the, gau trang Bac cuc) */
+var CACHE = 'sieu-nhi-kham-pha-v11';
+var CORE = ['./','./index.html','./manifest.json','./icon-192.png','./icon-512.png','./icon-maskable-512.png','./apple-touch-icon.png'];
 self.addEventListener('install', function(e){
   e.waitUntil(caches.open(CACHE).then(function(c){ return c.addAll(CORE); }).then(function(){ return self.skipWaiting(); }));
 });

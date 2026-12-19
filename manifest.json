@@ -1,8 +1,9 @@
 {
   "name": "Siêu Nhí Khám Phá — Đồng Hồ, Khoa Học & Nhanh Như Chớp",
   "short_name": "Siêu Nhí Khám Phá",
-  "description": "App học vui cho bé: đồng hồ tư duy, bách khoa khoa học, nhanh như chớp cùng bạn Gấu.",
+  "description": "App học vui cho bé: đồng hồ tư duy, bách khoa khoa học, nhanh như chớp cùng Gấu trắng Bắc cực mũm mĩm.",
   "lang": "vi",
+  "id": "./index.html",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
